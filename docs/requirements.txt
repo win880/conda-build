@@ -5,7 +5,7 @@ conda-sphinx-theme==0.4.0
 linkify-it-py==2.1.0
 myst-parser==5.0.0
 pylint<4
-requests==2.32.5
+requests==2.33.0
 ruamel.yaml==0.19.1
 sphinx-argparse==0.5.2
 sphinx-autobuild==2025.8.25
